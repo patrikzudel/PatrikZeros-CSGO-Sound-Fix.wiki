@@ -1,14 +1,17 @@
-# PatrikZero's CS:GO Hearing protection
+<img src="https://raw.githubusercontent.com/patrikzudel/PatrikZeros-CSGO-Sound-Fix/main/Logos/LogoLight.png?sanitize=true#gh-dark-mode-only" alt="Logo"><img src="https://raw.githubusercontent.com/patrikzudel/PatrikZeros-CSGO-Sound-Fix/main/Logos/LogoDark.png?sanitize=true#gh-light-mode-only" alt="Logo">
 
-Program that lowers volume when you die and get flashed in CS:GO.  
-**It aims to lower the chance of hearing damage by significantly reducing overall sound exposure.**  
+<a href="https://raw.githubusercontent.com/patrikzudel/PatrikZeros-CSGO-Sound-Fix/main/Logos/FaceitVerified.png">
+<img src="https://raw.githubusercontent.com/patrikzudel/PatrikZeros-CSGO-Sound-Fix/main/Logos/FaceitVerified.png?sanitize=true#gh-light-mode-only" alt="Logo" width="150px" style="float: left"></a>
+
+Program that lowers volume when you are not alive and get flashed in CS:GO.  
+**It aims to lower the chance of hearing damage and fatigue by significantly reducing overall sound exposure.**  
 Uses game state integration. Anti-cheat safe. 
 
   #### This will not get you VAC banned 100%  as it does not hook into the game in any sort of way.
 
-  ## 📖 Usage
+  ## 📖 How to use
   - Download from [Releases](https://github.com/patrikzudel/PatrikZeros-CSGO-Sound-Fix/releases/)
-  - Chrome might flag it as a dangerous file because it doesn't know what it is but don't worry, as it is open source you can compile the code for yourself if you don't trust the `.exe`!
+  - Chrome / Windows defender might flag it as a dangerous file because it doesn't know what it is but don't worry, as it is open source you can compile the code for yourself if you don't trust the `.exe`!
   - Put `gamestate_integration_VolumeFix.cfg` into your `Steam\steamapps\common\Counter-Strike Global Offensive\csgo\cfg`
   - Run the .exe
     - You can also change settings in `settings.txt`. If you want to disable a feature just put the value to `1.00`. 
@@ -53,8 +56,9 @@ My limited testing so far showed that lowering volume after death can lower expo
 
 ## 🍀 Supporters
 
-**[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/patrikzero)**
-> If you like this project and would like to support me, feel free to buy me a coffee! ☕☕☕
+**[!["Buy Me A Ramen"](https://raw.githubusercontent.com/patrikzudel/patrikzudel/main/ramen.png)](https://www.buymeacoffee.com/patrikzero)**
+
+> If you like this project and would like to support me, feel free to buy me a ramen! 🍜🍜🍜
 
   ## 📋 To be added
 
@@ -76,7 +80,3 @@ My limited testing so far showed that lowering volume after death can lower expo
 ## 📃 Sources
 - In `sources.txt`
 - Thanks to mdhedelund, Andre Miras, Simon Brunning and Mark Hammond.
-
----
-
-💻❤🍲 by [Patrik Žúdel](https://twitter.com/PatrikZero)
